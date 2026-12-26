@@ -1,15 +1,27 @@
-## My Tech Stack
+<div align="center">
 
-![Java](https://img.shields.io/badge/Language-Java-orange?logo=java&logoColor=white)
+## 🛠️ Tech Stack
 
-![Spring](https://img.shields.io/badge/Framework-Spring-green?logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/ORM-Hibernate-yellow?logo=hibernate&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-Java_Persistence_API-blue?logo=java&logoColor=white) ![Thymeleaf](https://img.shields.io/badge/Template-Thymeleaf-blue?logo=thymeleaf&logoColor=white) ![Maven](https://img.shields.io/badge/Build-Maven-yellow?logo=apache-maven&logoColor=white)
+### Backend
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/Database-MySQL-blue?logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-blue?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/Database-MongoDB-green?logo=mongodb&logoColor=white)
+### Base de datos
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
+![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge)
 
-![IntelliJ IDEA](https://img.shields.io/badge/IDE-IntelliJ_IDEA-blue?logo=intellijidea&logoColor=white) ![Git](https://img.shields.io/badge/Version_Control-Git-red?logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Container-Docker-blue?logo=docker&logoColor=white)
+### Seguridad y testing
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
-![REST](https://img.shields.io/badge/API-RESTful-orange?logo=swagger&logoColor=white) ![SOAP](https://img.shields.io/badge/API-SOAP-blue?logo=soap&logoColor=white) ![JSON](https://img.shields.io/badge/Data-JSON-lightgrey?logo=json&logoColor=white) ![XML](https://img.shields.io/badge/Data-XML-lightgrey?logo=xml&logoColor=white)
+### Herramientas
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-![JWT](https://img.shields.io/badge/Security-JWT-yellow?logo=json-web-tokens&logoColor=white)
-
-![Microservices](https://img.shields.io/badge/Architecture-Microservices-blue?logo=microservices&logoColor=white) ![Tomcat](https://img.shields.io/badge/Server-Apache_Tomcat-red?logo=apache-tomcat&logoColor=white)
+</div>
